@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Каталог — Уют Home</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container header__inner">
+      <a href="index.html" class="logo">Уют Home</a>
+      <nav class="nav">
+        <a href="index.html" class="nav__link">Главная</a>
+        <a href="catalog.html" class="nav__link nav__link--active">Каталог</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="catalog">
+    <div class="container">
+      <div class="catalog__header">
+        <h1 class="page-title">Каталог</h1>
+        <div class="filters" id="filters">
+          <button class="filter active" data-category="all">Все</button>
+          <button class="filter" data-category="sofa">Диваны</button>
+          <button class="filter" data-category="chair">Столы/Стулья</button>
+          <button class="filter" data-category="table">Кухни</button>
+          <button class="filter" data-category="bedroom">Спальни</button>
+        </div>
+      </div>
+
+      <div class="products" id="products"></div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <span class="logo">Уют Home</span>
+      <p>© 2026 Уют Home. Все права защищены.</p>
+    </div>
+  </footer>
+
+  <script src="js/products.js"></script>
+  <script src="js/catalog.js"></script>
+</body>
+</html>
