@@ -70,32 +70,6 @@ const products = [
     },
   },
   {
-    id: 8,
-    name: "Диван Николь ||",
-    price: 72000,
-    category: "sofa",
-    image: "images/sofanikol.jpg",
-    description: "Диван",
-    specs: {
-      "Материал": "",
-      "Размеры": "",
-      "Цвет": ""
-    },
-  },
-  {
-    id: 9,
-    name: "Стол",
-    price: 666,
-    category: "chair",
-    image: "images/tableee.jpg",
-    description: "",
-    specs: {
-      "Материал": "",
-      "Размеры": "",
-      "Цвет": ""
-    },
-  },
-  {
     id: 16,
     name: "Кухонный гарнитур Милагро 2.8х1.5м",
     price: 92200,
